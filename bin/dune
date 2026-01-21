@@ -1,0 +1,4 @@
+(executable
+ (public_name inferno)
+ (name main)
+ (libraries inferno llvm llvm.irreader))
